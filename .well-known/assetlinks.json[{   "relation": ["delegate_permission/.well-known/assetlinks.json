@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.rpriya9606_cmyk.twa",
+    "sha256_cert_fingerprints": ["CC:1E:43:BD:C9:CC:CF:EE:91:4C:D5:77:9D:DB:31:4D:16:AC:38:5F:75:FC:AE:C9:53:76:7B:06:70:7E:70:28"]
+  }
+}]
