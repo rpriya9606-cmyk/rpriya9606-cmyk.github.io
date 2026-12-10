@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.rpriya9606_cmyk.twa",
-    "sha256_cert_fingerprints": ["30:83:49:2F:59:AB:8A:7D:4D:DC:7F:76:1E:7D:29:1A:2D:A9:6B:2E:0D:F4:7D:50:98:E1:10:52:0D:6B:CB:D0"]
+    "sha256_cert_fingerprints": [
+      "30:83:49:2F:59:AB:8A:7D:4D:DC:7F:76:1E:7D:29:1A:2D:A9:6B:2E:0D:F4:7D:50:98:E1:10:52:0D:6B:CB:D0",
+      "CC:1E:43:BD:C9:CC:CF:EE:91:4C:D5:77:9D:DB:31:4D:16:AC:38:5F:75:FC:AE:C9:53:76:7B:06:70:7E:70:28"
+    ]
   }
 }]
